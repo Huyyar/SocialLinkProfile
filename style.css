@@ -1,0 +1,63 @@
+.card{ 
+    border-radius : 20px;
+    box-shadow: 0 4px 8px;
+    background: hsl(0, 0%, 8%);
+    padding : 30px ; 
+    text-align: center;
+    width: 300px;
+}
+body { 
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Figtree", sans-serif;
+  
+}
+.name { 
+ color : hsl(0, 0%, 100%) ; 
+ font-size: 20px;
+ font-weight: 700;
+ margin: 10px 0;   
+
+}
+
+.location { 
+color :hsl(75, 94%, 57%)  ; 
+font-size: 14px;
+font-weight: 600;
+margin-bottom: 20px;
+}
+.bio{ 
+color :#aaa; 
+font-size:14px ;
+margin-bottom: 15px;
+}
+.avatar {
+    width: 80px;
+    height:80px ; 
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.button { 
+    display : block; 
+    background-color:hsl(0, 0%, 12%) ; 
+    color : white ; 
+    padding :10px ; 
+    border-radius:  8px;
+    margin :8px 0 ; 
+    transition: all 0.2s ease;   
+    font-weight: bold;
+    width:100% ; 
+     
+    text-align: center;
+}
+.button:hover {
+  background-color: #555;      /* Sáng hơn khi hover */
+}
+
+.button:active {
+  transform: scale(0.97);      /* Nhỏ lại khi bấm */
+}
